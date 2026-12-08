@@ -1,0 +1,11 @@
+   kind   | count 
+----------+-------
+ page     |    10
+ product  |    12
+ solution |    12
+ project  |     3
+ service  |     3
+ news     |     4
+ document |    15
+(7 rows)
+

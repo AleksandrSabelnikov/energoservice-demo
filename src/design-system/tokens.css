@@ -1,0 +1,2 @@
+:root{--canvas:#eeeee8;--paper:#fafaf6;--ink:#131b20;--muted:#4e6066;--blue:#195d92;--dark:#182d39;--rule:#bcc4c3;--mono:'IBM Plex Mono',monospace;--sans:'Manrope Variable',Arial,sans-serif;--gutter:clamp(20px,4.2vw,108px);--space:clamp(64px,8vw,164px);--cols:12;--ease:cubic-bezier(.2,.7,.25,1)}
+@media(max-width:1024px){:root{--cols:8}}@media(max-width:660px){:root{--cols:4}}

@@ -1,0 +1,29 @@
+{
+  "version": "12.6.1",
+  "fetchTime": "2026-12-08T09:58:40.419Z",
+  "url": "http://127.0.0.1:3137/",
+  "scores": {
+    "performance": 77,
+    "accessibility": 100,
+    "best-practices": 96,
+    "seo": 69
+  },
+  "metrics": {
+    "largest-contentful-paint": 4847.612999999999,
+    "cumulative-layout-shift": 0.09675141450454869,
+    "total-blocking-time": 178
+  },
+  "failed": [
+    "errors-in-console",
+    "redirects",
+    "largest-contentful-paint-element",
+    "unused-javascript",
+    "is-crawlable",
+    "bf-cache",
+    "document-latency-insight",
+    "dom-size-insight",
+    "forced-reflow-insight",
+    "image-delivery-insight",
+    "legacy-javascript-insight"
+  ]
+}

@@ -1,0 +1,41 @@
+
+> energoservice-astra@0.1.0 build
+> next build
+
+▲ Next.js 16.5.1 (Turbopack)
+- Environments: .env
+✓ Running next.config.mjs took 21ms
+- Experiments (use with caution):
+  · serverActions
+  ⨯ turbopackServerFastRefresh
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 556ms
+  Running TypeScript ...
+  Finished TypeScript in 2.6s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/4) ...
+  Generating static pages using 11 workers (1/4) 
+  Generating static pages using 11 workers (2/4) 
+  Generating static pages using 11 workers (3/4) 
+✓ Generating static pages using 11 workers (4/4) in 107ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /_not-found
+├ ƒ /[[...slug]]
+├ ƒ /admin/[[...segments]]
+├ ƒ /api/[...slug]
+├ ƒ /catalog/[number]
+├ ƒ /health
+├ ƒ /preview/[id]
+├ ○ /robots.txt
+├ ƒ /sitemap.xml
+├ ƒ /staff/attachments/[id]
+├ ƒ /staff/export
+└ ƒ /upload/[...legacy]
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

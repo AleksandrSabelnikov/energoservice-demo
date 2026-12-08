@@ -1,0 +1,1 @@
+export default function Missing(){return <article className="inner section"><small>404 / Навигация</small><h1 className="pageTitle">Страница не найдена</h1><a className="textlink" href="/search">Найти материал ↗</a></article>}
