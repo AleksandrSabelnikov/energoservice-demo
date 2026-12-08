@@ -1,4 +1,5 @@
 import './site.css'
+import '../../design-system/film.css'
 import '@fontsource/ibm-plex-mono/cyrillic-400.css'
 import '@fontsource/ibm-plex-mono/latin-400.css'
 import {Header} from '@/components/navigation'
