@@ -7,8 +7,12 @@
 .navLine{display:flex;padding:0 10px;align-items:center;min-height:44px}
 .navLine nav{display:flex;width:100%;justify-content:space-between}
 .navLine button{padding:13px 15px;font-size:14px;line-height:18.2px;color:inherit;letter-spacing:.01em}
-.dockMark{display:none}.compact .dockMark{display:block;width:46px;flex-shrink:0;overflow:hidden;padding-inline:5px}
-.dockMark img{width:128px;max-width:none;filter:brightness(0) invert(1)}
+.navLine{position:relative;isolation:isolate;background:transparent}
+.navLine:before{content:'';position:absolute;inset:0;left:-48px;background:#30332ff2;border-radius:16px;z-index:-1;clip-path:inset(0 0 0 48px round 16px);transition:clip-path .46s cubic-bezier(.22,1,.36,1)}
+.compact .navLine:before{clip-path:inset(0 round 16px)}
+.dockMark{position:absolute;inset:0 auto 0 -48px;width:48px;display:grid;place-items:center;opacity:0;visibility:hidden;transform:translateX(7px);transition:opacity .22s ease,transform .4s cubic-bezier(.22,1,.36,1),visibility 0s .4s}
+.dockMark span{display:block;width:27px;height:28px;overflow:hidden}.dockMark img{height:28px;width:auto;max-width:none;filter:brightness(0) invert(1)}
+.compact .dockMark{visibility:visible;opacity:1;transform:none;transition-delay:.07s,.05s,0s}
 .sectionPanel{position:absolute;inset:calc(100% + 4px) 0 auto;padding:24px 18px 16px;box-shadow:0 0 0 1px #ffffff18;animation:panelIn .18s ease-out}
 .sectionPanel:before{content:'';position:absolute;bottom:100%;height:5px;inset-inline:0}
 .navColumns{display:grid;grid-auto-columns:minmax(0,1fr);grid-auto-flow:column;gap:12px;min-height:150px}.navColumns a{display:block;padding:5px 0;color:#d4d7d1;overflow-wrap:anywhere}.navColumns .current a,.navColumns a:hover{color:white}.navColumns a:first-child{font-weight:650;color:white}
