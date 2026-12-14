@@ -1,0 +1,13 @@
+
+> energoservice-astra@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 /home/otto/project/Energo_sernice
+
+
+ Test Files  1 passed (1)
+      Tests  7 passed (7)
+   Start at  13:03:15
+   Duration  176ms (transform 31ms, setup 0ms, import 75ms, tests 6ms, environment 0ms)
+

@@ -1,0 +1,1244 @@
+[
+  {
+    "path": "/",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/about",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/about",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/competencies",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/competencies",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/certificates",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/certificates",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/support",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/support",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/contacts",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/contacts",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/privacy",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/privacy",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/uspeshno-zavershen-proekt-sistemy-elektrosnabzheniya-1",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/uspeshno-zavershen-proekt-sistemy-elektrosnabzheniya-1",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/vedutsya-stroitelno-montazhnye-raboty",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/vedutsya-stroitelno-montazhnye-raboty",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/zavershen-kompleks-elektromontazhnykh-rabot",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/zavershen-kompleks-elektromontazhnykh-rabot",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/uspeshno-zavershen-proekt-sistemy-elektrosnabzheniya",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news/uspeshno-zavershen-proekt-sistemy-elektrosnabzheniya",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enip-2",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enip-2",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/esm",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/esm",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmu",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmu",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmi",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmi",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmv",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enmv",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enlz",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enlz",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enks-2",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enks-2",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enks-3m",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enks-3m",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enkm-3",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/enkm-3",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/smpr",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/smpr",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/cabinets",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/cabinets",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/accessories",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/accessories",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d01",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d01",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d02",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d02",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d03",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d03",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d04",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s04",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d04",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d05",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s04",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s05",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d05",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d06",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s05",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s06",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d06",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d07",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s06",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s07",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d07",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d08",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s07",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s08",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d08",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d09",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s08",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s09",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d09",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d10",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s09",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s10",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d10",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d11",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s10",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s11",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d11",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d12",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s11",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s12",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d12",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d13",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s12",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s13",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d13",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d14",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s13",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s14",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d14",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d15",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s14",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s15",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents/d15",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/rosseti",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/solutions/s15",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/railways",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/rosseti",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/industrial",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/railways",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/tp-55",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/services/industrial",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/metro",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/tp-55",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/milodezhskaya",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/metro",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects/milodezhskaya",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/partners",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/company/partners",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/documents",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/search",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/projects",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/request",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/news",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/search",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/catalog/1",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/request",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/category/measurement",
+    "width": 390,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/catalog/1",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/missing-style-audit",
+    "width": 390,
+    "status": 404,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/products/category/measurement",
+    "width": 1440,
+    "status": 200,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  },
+  {
+    "path": "/missing-style-audit",
+    "width": 1440,
+    "status": 404,
+    "overflow": false,
+    "family": "\"Manrope Variable\", Arial, sans-serif",
+    "background": "rgb(255, 255, 255)",
+    "headingFont": "\"Manrope Variable\", Arial, sans-serif"
+  }
+]

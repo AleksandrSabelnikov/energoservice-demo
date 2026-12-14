@@ -1,0 +1,14 @@
+server {
+  listen 443 ssl;
+  server_name STAGING_HOST;
+  ssl_certificate /etc/nginx/tls/fullchain.pem;
+  ssl_certificate_key /etc/nginx/tls/privkey.pem;
+  client_max_body_size 26m;
+  location / {
+    proxy_pass http://127.0.0.1:3137;
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-Host $host;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header X-Real-IP $remote_addr;
+  }
+}
