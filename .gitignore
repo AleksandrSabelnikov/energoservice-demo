@@ -12,3 +12,5 @@ docs/migration/source/*.html
 *lighthouse.*/
 
 .DS_Store
+
+.idea/
