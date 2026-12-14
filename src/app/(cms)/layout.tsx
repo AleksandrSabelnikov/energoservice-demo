@@ -1,4 +1,5 @@
 import '@payloadcms/next/css'
+import './theme.css'
 import {RootLayout,handleServerFunctions} from '@payloadcms/next/layouts'
 import type {ServerFunctionClient} from 'payload'
 import config from '@payload-config'

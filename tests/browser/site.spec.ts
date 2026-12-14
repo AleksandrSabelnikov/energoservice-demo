@@ -12,7 +12,7 @@ test('опубликованные маршруты, документы и ст�
   expect((await request.get('/unpublished-unknown')).status()).toBe(404)
 })
 test('экспозиция, поиск, фильтр, сравнение',async({page})=>{
- await page.goto('/');await page.getByRole('button',{name:'ENMU',exact:true}).click()
+ await page.goto('/');await expect(page.locator('#equipment')).toHaveCount(0);await page.locator('.solutionFeature a[href="/products"]').click();await page.getByRole('button',{name:'ENMU',exact:true}).click()
  await expect(page.locator('.exhibit h2')).toHaveText('ENMU')
  await page.goto('/search?q=ЭНИП');await expect(page.locator('.rows a[href="/products/enip-2"]')).toBeVisible()
  await page.goto('/products?cat=Измерения');await expect(page.locator('.gallery>div')).toHaveCount(3)

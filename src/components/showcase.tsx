@@ -7,7 +7,7 @@ export function Showcase({items}:{items:Sample[]}){const [selected,set]=useState
     return()=>{alive=false;stop?.()}
   },[selected])
   if(!active)return null
-  return <section className="showcase section" id="equipment"><div className="ruler"><span>02 / Экспозиция оборудования</span><span>Технический атлас</span></div>
-    <div className="exhibit"><div className="plate"><span className="coordinate">РИС. {String(selected+1).padStart(2,'0')} / ОБЩИЙ ВИД</span><img ref={frame} loading="lazy" src={active.image} alt={active.title}/><span className="plateScale">┝━━━━┿━━━━┥</span></div>
-    <div className="exhibitText"><small>{active.category}</small><h2>{active.title}</h2><p>{active.description}</p><div className="actions"><a href={active.path}>Карточка прибора ↗</a><a href={active.document}>Каталог PDF ↓</a></div>
+  return <section className="showcase section" id="equipment" aria-label="Семейства оборудования">
+    <div className="exhibit"><div className="plate"><img ref={frame} loading="lazy" src={active.image} alt={active.title}/></div>
+    <div className="exhibitText"><small>{active.category}</small><h2>{active.title}</h2><p>{active.description}</p><div className="actions"><a href={active.path}>Карточка прибора</a><a href={active.document}>Каталог PDF</a></div>
     <div className="selector" aria-label="Выбор прибора">{items.map((m,i)=><button aria-pressed={i===selected} key={m.path} onClick={()=>set(i)}>{m.title}</button>)}</div></div></div></section>}

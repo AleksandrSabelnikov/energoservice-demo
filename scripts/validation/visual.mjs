@@ -25,9 +25,9 @@ async function shot(width,height,dir,path,name,full=true){
 }
 try{
  if(stage==='1')await shot(1440,900,'gate1','/','home')
- if(stage==='2'){await shot(390,844,'gate2','/','home');await shot(1440,900,'gate2','/','equipment')}
+ if(stage==='2'){await shot(390,844,'gate2','/','home');await shot(1440,900,'gate2','/products','equipment')}
  if(stage==='3'){
-   for(const [path,name] of [['/','home'],['/company/about','company'],['/products','products'],['/products/enip-2','detail'],['/','equipment'],[pages.find(m=>m.kind==='solution').path,'solution'],['/projects/milodezhskaya','project'],['/documents','documents'],['/news','news'],['/contacts','contacts'],['/request','request']])await shot(1440,900,'desktop',path,name)
+   for(const [path,name] of [['/','home'],['/company/about','company'],['/products','products'],['/products/enip-2','detail'],['/products','equipment'],[pages.find(m=>m.kind==='solution').path,'solution'],['/projects/milodezhskaya','project'],['/documents','documents'],['/news','news'],['/contacts','contacts'],['/request','request']])await shot(1440,900,'desktop',path,name)
    for(const width of [320,375,390,430,768,1024,1920,2560])for(const [path,name] of [['/','home'],['/products','products']])await shot(width,width<500?844:1024,width<=430?'mobile':width<=1024?'tablet':'desktop',path,name+'-'+width,width===390||width===768)
    await shot(1440,900,'admin','/admin','dashboard')
  }
