@@ -1,0 +1,47 @@
+[
+  {
+    "version": "12.6.1",
+    "fetchTime": "2026-12-08T10:01:41.871Z",
+    "scores": {
+      "performance": 89,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "metrics": {
+      "largest-contentful-paint": 3349.665500000001,
+      "cumulative-layout-shift": 0.09675141450454869,
+      "total-blocking-time": 69.00000000000023
+    }
+  },
+  {
+    "version": "12.6.1",
+    "fetchTime": "2026-12-08T10:01:30.696Z",
+    "scores": {
+      "performance": 89,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "metrics": {
+      "largest-contentful-paint": 3364.9895,
+      "cumulative-layout-shift": 0.09675141450454869,
+      "total-blocking-time": 75.50000000000023
+    }
+  },
+  {
+    "version": "12.6.1",
+    "fetchTime": "2026-12-08T10:01:18.436Z",
+    "scores": {
+      "performance": 86,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 69
+    },
+    "metrics": {
+      "largest-contentful-paint": 3770.1525,
+      "cumulative-layout-shift": 0.09675141450454869,
+      "total-blocking-time": 112
+    }
+  }
+]

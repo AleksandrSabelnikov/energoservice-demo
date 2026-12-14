@@ -1,0 +1,6 @@
+@import "../../design-system/tokens.css";
+@import "../../design-system/fonts.css";
+
+/* Use Payload's theme API so validation, status colours and dark mode remain legible. */
+html:root{--font-body:var(--sans);--font-mono:var(--mono)}
+html[data-theme=light]{--theme-bg:var(--paper);--theme-text:var(--ink);--theme-border-color:var(--rule)}

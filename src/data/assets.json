@@ -1,0 +1,497 @@
+{
+  "/local/templates/energoservice/img/logo.png": {
+    "source": "/local/templates/energoservice/img/logo.png",
+    "title": "logo.png",
+    "url": "/media/81021b7104127565f87d.png",
+    "display": "/media/81021b7104127565f87d.png.webp",
+    "bytes": 5797,
+    "sha256": "81021b7104127565f87de10314a138620d555e623363ffe4313bf0dcb474a45d",
+    "width": 501,
+    "height": 130
+  },
+  "/upload/enip2ru_product_catalog_ru.pdf": {
+    "source": "/upload/enip2ru_product_catalog_ru.pdf",
+    "title": "Продукция",
+    "url": "/documents/e415e5c47881779aae4a.pdf",
+    "display": "/documents/e415e5c47881779aae4a.pdf",
+    "bytes": 7028593,
+    "sha256": "e415e5c47881779aae4a57270762daa52ba9e32d1844a9f15cbdc647fdc86a0a",
+    "pages": 52
+  },
+  "/local/templates/energoservice/img/cart.png": {
+    "source": "/local/templates/energoservice/img/cart.png",
+    "title": "cart.png",
+    "url": "/media/3614a357ed07793bb4f2.png",
+    "display": "/media/3614a357ed07793bb4f2.png.webp",
+    "bytes": 417,
+    "sha256": "3614a357ed07793bb4f202cf21029b1683f4325e9c88a52a89eab09c8d4fad3a",
+    "width": 19,
+    "height": 19
+  },
+  "/local/templates/energoservice/img/p_1.jpg": {
+    "source": "/local/templates/energoservice/img/p_1.jpg",
+    "title": "p_1.jpg",
+    "url": "/media/11546461344263301df9.jpg",
+    "display": "/media/11546461344263301df9.jpg.webp",
+    "bytes": 8879,
+    "sha256": "11546461344263301df95b8203b7981de3be34d9db8341f940014f03d40adfde",
+    "width": 118,
+    "height": 158
+  },
+  "/local/templates/energoservice/img/about_banner.jpg": {
+    "source": "/local/templates/energoservice/img/about_banner.jpg",
+    "title": "about_banner.jpg",
+    "url": "/media/5ba63ddc30c4dbbcaa33.jpg",
+    "display": "/media/5ba63ddc30c4dbbcaa33.jpg.webp",
+    "bytes": 272409,
+    "sha256": "5ba63ddc30c4dbbcaa3374c1e0c59aed9eca87f5a8251d4da401e4c8453d425e",
+    "width": 1362,
+    "height": 607
+  },
+  "/upload/Презентация 2025.pdf": {
+    "source": "/upload/Презентация 2025.pdf",
+    "title": "Презентация 2025",
+    "url": "/documents/5796866e24f067101bbe.pdf",
+    "display": "/documents/5796866e24f067101bbe.pdf",
+    "bytes": 1267576,
+    "sha256": "5796866e24f067101bbed9d3200abf061c7c281ec943ad166afefe432fbd8c1d",
+    "pages": 19
+  },
+  "/upload/ПРЕЗЕНТАЦИЯ ЭНЕРГОСЕРВИС ЦС с ПНиН и ССПИ.pdf": {
+    "source": "/upload/ПРЕЗЕНТАЦИЯ ЭНЕРГОСЕРВИС ЦС с ПНиН и ССПИ.pdf",
+    "title": "ПРЕЗЕНТАЦИЯ ЭНЕРГОСЕРВИС ЦС с ПНиН и ССПИ",
+    "url": "/documents/d9ca8a3540047976cd51.pdf",
+    "display": "/documents/d9ca8a3540047976cd51.pdf",
+    "bytes": 18680673,
+    "sha256": "d9ca8a3540047976cd51f651ff897c117c606009a625090d2681dacfe1f23df8",
+    "pages": 68
+  },
+  "/upload/iblock/c90/z5i94g07slxwxynnqha9uriw4ti5clsj/a_a_1.png": {
+    "source": "/upload/iblock/c90/z5i94g07slxwxynnqha9uriw4ti5clsj/a_a_1.png",
+    "title": "a_a_1.png",
+    "url": "/media/c5cfe16ab1271fba8ee3.png",
+    "display": "/media/c5cfe16ab1271fba8ee3.png.webp",
+    "bytes": 1908,
+    "sha256": "c5cfe16ab1271fba8ee32b4826094a621a6b19e2c7a8243694e581f2f0dcf395",
+    "width": 40,
+    "height": 47
+  },
+  "/upload/iblock/ece/k1jbragk6k2yqomitsupmzawh5n3bwk0/a_a_2.png": {
+    "source": "/upload/iblock/ece/k1jbragk6k2yqomitsupmzawh5n3bwk0/a_a_2.png",
+    "title": "a_a_2.png",
+    "url": "/media/f2c2f3398746973e895e.png",
+    "display": "/media/f2c2f3398746973e895e.png.webp",
+    "bytes": 1000,
+    "sha256": "f2c2f3398746973e895e5664c59bdb973b39866952c7e7d6819197c72f724693",
+    "width": 50,
+    "height": 27
+  },
+  "/upload/iblock/004/fzdz3u9749zae3qixvcf0ctppbegzag5/a_a_3.png": {
+    "source": "/upload/iblock/004/fzdz3u9749zae3qixvcf0ctppbegzag5/a_a_3.png",
+    "title": "a_a_3.png",
+    "url": "/media/5ced69a5dcb072cdd649.png",
+    "display": "/media/5ced69a5dcb072cdd649.png.webp",
+    "bytes": 2435,
+    "sha256": "5ced69a5dcb072cdd649f5c95a04600aed96c5e163767b23c1779058ea943b96",
+    "width": 50,
+    "height": 50
+  },
+  "/local/templates/energoservice/img/mail.png": {
+    "source": "/local/templates/energoservice/img/mail.png",
+    "title": "mail.png",
+    "url": "/media/b29d106e05a584afdcf9.png",
+    "display": "/media/b29d106e05a584afdcf9.png.webp",
+    "bytes": 380,
+    "sha256": "b29d106e05a584afdcf91ed92deda49332633e4b942387bd7ef159853c0d97f6",
+    "width": 17,
+    "height": 13
+  },
+  "/local/templates/energoservice/img/calendar.png": {
+    "source": "/local/templates/energoservice/img/calendar.png",
+    "title": "calendar.png",
+    "url": "/media/7b1595dc325fcf395efc.png",
+    "display": "/media/7b1595dc325fcf395efc.png.webp",
+    "bytes": 466,
+    "sha256": "7b1595dc325fcf395efceb7d956ec976ace9691f7924237f0eff0fc076379095",
+    "width": 17,
+    "height": 17
+  },
+  "/local/templates/energoservice/img/location.png": {
+    "source": "/local/templates/energoservice/img/location.png",
+    "title": "location.png",
+    "url": "/media/f4618c5c15af641f351d.png",
+    "display": "/media/f4618c5c15af641f351d.png.webp",
+    "bytes": 475,
+    "sha256": "f4618c5c15af641f351d21079141ebe2ef5aa477ab4d44a4c59cdf5f40c83c70",
+    "width": 15,
+    "height": 17
+  },
+  "/local/templates/energoservice/img/pay_sprite.png": {
+    "source": "/local/templates/energoservice/img/pay_sprite.png",
+    "title": "pay_sprite.png",
+    "url": "/media/643d1cd27ff5c2281c07.png",
+    "display": "/media/643d1cd27ff5c2281c07.png.webp",
+    "bytes": 2388,
+    "sha256": "643d1cd27ff5c2281c07f9eccd147b0038343532f0ce2c37c6755febd00fe787",
+    "width": 211,
+    "height": 16
+  },
+  "/upload/kzr/Цифровая подстанция.pdf": {
+    "source": "/upload/kzr/Цифровая подстанция.pdf",
+    "title": "Цифровая подстанция",
+    "url": "/documents/41d952d1360bf561c99c.pdf",
+    "display": "/documents/41d952d1360bf561c99c.pdf",
+    "bytes": 1384457,
+    "sha256": "41d952d1360bf561c99c9212c9b17d6531082e40fc7aadf8855dc5c398af644d",
+    "pages": 11
+  },
+  "/upload/kzr/Цифровая ячейка.pdf": {
+    "source": "/upload/kzr/Цифровая ячейка.pdf",
+    "title": "Цифровая ячейка",
+    "url": "/documents/23fd28e1452d406760d4.pdf",
+    "display": "/documents/23fd28e1452d406760d4.pdf",
+    "bytes": 4639607,
+    "sha256": "23fd28e1452d406760d4212814b9d63e4faf4b597ad8eba77a5671494233a6f7",
+    "pages": 11
+  },
+  "/upload/kzr/ЦИФРОВОЙ ТРАНСФОРМАТОР ТОКА И НАПРЯЖЕНИЯ.pdf": {
+    "source": "/upload/kzr/ЦИФРОВОЙ ТРАНСФОРМАТОР ТОКА И НАПРЯЖЕНИЯ.pdf",
+    "title": "Цифровой трансформатор тока и напряжения",
+    "url": "/documents/3dcf3681807391e82203.pdf",
+    "display": "/documents/3dcf3681807391e82203.pdf",
+    "bytes": 12435000,
+    "sha256": "3dcf3681807391e82203fe80bc85e97a9728efff68dec81af085191de02f14ea",
+    "pages": 14
+  },
+  "/upload/kzr/Мониторнг трансформаторов.pdf": {
+    "source": "/upload/kzr/Мониторнг трансформаторов.pdf",
+    "title": "Мониторинг трансформаторов",
+    "url": "/documents/5d83795ec1dfe731d89a.pdf",
+    "display": "/documents/5d83795ec1dfe731d89a.pdf",
+    "bytes": 2958397,
+    "sha256": "5d83795ec1dfe731d89a128e76a47d9ef3a72bcef14d5834eb68511db956d798",
+    "pages": 11
+  },
+  "/upload/kzr/Облачный (виртуальный) ЦУС.pdf": {
+    "source": "/upload/kzr/Облачный (виртуальный) ЦУС.pdf",
+    "title": "Облачный (виртуальный ) ЦУС",
+    "url": "/documents/af5fc97a1da4f749399a.pdf",
+    "display": "/documents/af5fc97a1da4f749399a.pdf",
+    "bytes": 3327315,
+    "sha256": "af5fc97a1da4f749399a2879428c652cdad019ad26b122ab53ec4f40f14c3491",
+    "pages": 10
+  },
+  "/upload/kzr/Локализация  КЗ и ОЗЗ. Индикатор Состояния Линии ВЛ 6-10кВ.pdf": {
+    "source": "/upload/kzr/Локализация  КЗ и ОЗЗ. Индикатор Состояния Линии ВЛ 6-10кВ.pdf",
+    "title": "Локализация КЗ и ОЗЗ. Индикатор Состояния Линии ВЛ 6-10кВ",
+    "url": "/documents/1d580d4778c3a0d2644b.pdf",
+    "display": "/documents/1d580d4778c3a0d2644b.pdf",
+    "bytes": 6029525,
+    "sha256": "1d580d4778c3a0d2644b61f0926c215c9fd5b9cfbc4169a09bb9352a77f97747",
+    "pages": 22
+  },
+  "/upload/kzr/Разъединитель с ИСЛ для линий 6(10)кВ.pdf": {
+    "source": "/upload/kzr/Разъединитель с ИСЛ для линий 6(10)кВ.pdf",
+    "title": "Автоматизированный разъединитель",
+    "url": "/documents/e7b190873e99257d8f07.pdf",
+    "display": "/documents/e7b190873e99257d8f07.pdf",
+    "bytes": 1179067,
+    "sha256": "e7b190873e99257d8f0798819afb0b74512e925d3a613f4832a140b77aca35d4",
+    "pages": 9
+  },
+  "/upload/kzr/САВС – Система автоматического восстановления сети.pdf": {
+    "source": "/upload/kzr/САВС – Система автоматического восстановления сети.pdf",
+    "title": "САВС – Система автоматического восстановления сети",
+    "url": "/documents/be089689e590adbcccb6.pdf",
+    "display": "/documents/be089689e590adbcccb6.pdf",
+    "bytes": 4939348,
+    "sha256": "be089689e590adbcccb6e03ede59d4645e2428c8564abd80e0449e5d9cbd0d72",
+    "pages": 21
+  },
+  "/upload/kzr/Концепция цифрового РЭС.pdf": {
+    "source": "/upload/kzr/Концепция цифрового РЭС.pdf",
+    "title": "Концепция цифрового РЭС",
+    "url": "/documents/50eaf5138da094846456.pdf",
+    "display": "/documents/50eaf5138da094846456.pdf",
+    "bytes": 1499270,
+    "sha256": "50eaf5138da094846456bb4beac08275608bb9eac2eeebcd716b35939e33d6af",
+    "pages": 15
+  },
+  "/upload/kzr/Автоматизированная система управления.pdf": {
+    "source": "/upload/kzr/Автоматизированная система управления.pdf",
+    "title": "Автоматизированная система управления",
+    "url": "/documents/7fe7a226c082946f8e98.pdf",
+    "display": "/documents/7fe7a226c082946f8e98.pdf",
+    "bytes": 6242860,
+    "sha256": "7fe7a226c082946f8e984bc624d5507c496449f1ac5ba890169cb9d800c3e44e",
+    "pages": 30
+  },
+  "/upload/kzr/Цифровой измерительный Трансформатор с РЗА.pdf": {
+    "source": "/upload/kzr/Цифровой измерительный Трансформатор с РЗА.pdf",
+    "title": "Цифровой измерительный Трансформатор с РЗА (Новое оборудование)",
+    "url": "/documents/8f22d3f82eadecdb48b7.pdf",
+    "display": "/documents/8f22d3f82eadecdb48b7.pdf",
+    "bytes": 476264,
+    "sha256": "8f22d3f82eadecdb48b7c81676fcabaf63eecb10a378ed570823df97da624147",
+    "pages": 3
+  },
+  "/upload/kzr/Презентация ECIT-1.pdf": {
+    "source": "/upload/kzr/Презентация ECIT-1.pdf",
+    "title": "Трансформатор измерительный наружной установки 35 кВ",
+    "url": "/documents/10aa4d332791685509b5.pdf",
+    "display": "/documents/10aa4d332791685509b5.pdf",
+    "bytes": 462723,
+    "sha256": "10aa4d332791685509b545587f6254ae56592fe1b3f6f5bf3d8654dfc247e2cc",
+    "pages": 2
+  },
+  "/upload/iblock/3ff/ceswvc6j3jgs8scx16civtcq9w6pzd21/main_slide_1.jpg": {
+    "source": "/upload/iblock/3ff/ceswvc6j3jgs8scx16civtcq9w6pzd21/main_slide_1.jpg",
+    "title": "main_slide_1.jpg",
+    "url": "/media/47415955eab917aa4dfc.jpg",
+    "display": "/media/47415955eab917aa4dfc.jpg.webp",
+    "bytes": 135057,
+    "sha256": "47415955eab917aa4dfc90322ca9f545a408c54a4232a17f3c57c2aef592f8ea",
+    "width": 994,
+    "height": 481
+  },
+  "/upload/resize_cache/iblock/d47/sva2vsawwjw2wpcu34plhdu0x31ra1bu/462_305_2/photo_2025-12-19_10-40-14.jpg": {
+    "source": "/upload/resize_cache/iblock/d47/sva2vsawwjw2wpcu34plhdu0x31ra1bu/462_305_2/photo_2025-12-19_10-40-14.jpg",
+    "title": "photo_2025-12-19_10-40-14.jpg",
+    "url": "/media/46776d09d34045490e65.jpg",
+    "display": "/media/46776d09d34045490e65.jpg.webp",
+    "bytes": 116551,
+    "sha256": "46776d09d34045490e65d26a3f1f0d7c219ffe8521b85b2f1ffe595323fe6cb8",
+    "width": 462,
+    "height": 305
+  },
+  "/upload/resize_cache/iblock/600/a16iy03vi62zyv41htqugefn47h2jeu2/462_305_2/dp_4.jpg": {
+    "source": "/upload/resize_cache/iblock/600/a16iy03vi62zyv41htqugefn47h2jeu2/462_305_2/dp_4.jpg",
+    "title": "dp_4.jpg",
+    "url": "/media/db63170996c19962f8cf.jpg",
+    "display": "/media/db63170996c19962f8cf.jpg.webp",
+    "bytes": 89765,
+    "sha256": "db63170996c19962f8cf56940bb164a696263cc969b3efb63eb8056c1a91333a",
+    "width": 462,
+    "height": 305
+  },
+  "/upload/resize_cache/iblock/953/jiz6mtvdv6i7kbhgzia27fhtzew4qnhf/462_305_2/dp_3.jpg": {
+    "source": "/upload/resize_cache/iblock/953/jiz6mtvdv6i7kbhgzia27fhtzew4qnhf/462_305_2/dp_3.jpg",
+    "title": "dp_3.jpg",
+    "url": "/media/7b6495c534611eb8d876.jpg",
+    "display": "/media/7b6495c534611eb8d876.jpg.webp",
+    "bytes": 87613,
+    "sha256": "7b6495c534611eb8d8765acd954134e7c90a9da563257cd9032df13314282cff",
+    "width": 462,
+    "height": 305
+  },
+  "/upload/resize_cache/iblock/572/bxmq4m1dx0i6oem6kc2h0tj2orchpi03/426_260_2/r_1.jpg": {
+    "source": "/upload/resize_cache/iblock/572/bxmq4m1dx0i6oem6kc2h0tj2orchpi03/426_260_2/r_1.jpg",
+    "title": "r_1.jpg",
+    "url": "/media/5bfa688600cb764c0b15.jpg",
+    "display": "/media/5bfa688600cb764c0b15.jpg.webp",
+    "bytes": 76728,
+    "sha256": "5bfa688600cb764c0b15699f99f405be7bcd0643d2b1364efcf6da2f59317231",
+    "width": 426,
+    "height": 260
+  },
+  "/upload/resize_cache/iblock/d54/o7xkhktobcp3jn6yxxf1vtd2tk35uu30/426_260_2/r_2.jpg": {
+    "source": "/upload/resize_cache/iblock/d54/o7xkhktobcp3jn6yxxf1vtd2tk35uu30/426_260_2/r_2.jpg",
+    "title": "r_2.jpg",
+    "url": "/media/15052a4c7e9876e67021.jpg",
+    "display": "/media/15052a4c7e9876e67021.jpg.webp",
+    "bytes": 86449,
+    "sha256": "15052a4c7e9876e67021c47745021b86592eeda99360b5b8e03893094129d5b9",
+    "width": 426,
+    "height": 260
+  },
+  "/upload/resize_cache/iblock/ad0/bwzcpjuq2nxeawe62n60hck68o8eftyp/426_260_2/r_3.jpg": {
+    "source": "/upload/resize_cache/iblock/ad0/bwzcpjuq2nxeawe62n60hck68o8eftyp/426_260_2/r_3.jpg",
+    "title": "r_3.jpg",
+    "url": "/media/745478a8c3a253312769.jpg",
+    "display": "/media/745478a8c3a253312769.jpg.webp",
+    "bytes": 62507,
+    "sha256": "745478a8c3a2533127698f2c641f8cd4fc53f63ad98915f1e1b80ca5082f4af4",
+    "width": 426,
+    "height": 260
+  },
+  "/upload/resize_cache/iblock/d47/sva2vsawwjw2wpcu34plhdu0x31ra1bu/555_342_2/photo_2025-12-19_10-40-14.jpg": {
+    "source": "/upload/resize_cache/iblock/d47/sva2vsawwjw2wpcu34plhdu0x31ra1bu/555_342_2/photo_2025-12-19_10-40-14.jpg",
+    "title": "photo_2025-12-19_10-40-14.jpg",
+    "url": "/media/860f2c253aa199e5526e.jpg",
+    "display": "/media/860f2c253aa199e5526e.jpg.webp",
+    "bytes": 147669,
+    "sha256": "860f2c253aa199e5526e6f6238ff2b64716b7cbf204fb516a77412dcf6c67803",
+    "width": 555,
+    "height": 342
+  },
+  "/upload/resize_cache/iblock/600/a16iy03vi62zyv41htqugefn47h2jeu2/555_342_2/dp_4.jpg": {
+    "source": "/upload/resize_cache/iblock/600/a16iy03vi62zyv41htqugefn47h2jeu2/555_342_2/dp_4.jpg",
+    "title": "dp_4.jpg",
+    "url": "/media/88b68237ba62d50d5f95.jpg",
+    "display": "/media/88b68237ba62d50d5f95.jpg.webp",
+    "bytes": 105675,
+    "sha256": "88b68237ba62d50d5f95126cf4845919a478111f27dd146215011b745df925cc",
+    "width": 555,
+    "height": 342
+  },
+  "/upload/resize_cache/iblock/953/jiz6mtvdv6i7kbhgzia27fhtzew4qnhf/555_342_2/dp_3.jpg": {
+    "source": "/upload/resize_cache/iblock/953/jiz6mtvdv6i7kbhgzia27fhtzew4qnhf/555_342_2/dp_3.jpg",
+    "title": "dp_3.jpg",
+    "url": "/media/b61ce171f46a8c48f546.jpg",
+    "display": "/media/b61ce171f46a8c48f546.jpg.webp",
+    "bytes": 107996,
+    "sha256": "b61ce171f46a8c48f546c7dd63609456aa755ffcba912cd80e4599f3398ebc65",
+    "width": 555,
+    "height": 342
+  },
+  "/local/templates/energoservice/img/sol_d.jpg": {
+    "source": "/local/templates/energoservice/img/sol_d.jpg",
+    "title": "sol_d.jpg",
+    "url": "/media/5eb45f6163e3eda686e4.jpg",
+    "display": "/media/5eb45f6163e3eda686e4.jpg.webp",
+    "bytes": 93316,
+    "sha256": "5eb45f6163e3eda686e4e3706e49f97ba7d8dfebaa75af7ab7c39054529dd604",
+    "width": 1023,
+    "height": 450
+  },
+  "/local/templates/energoservice/img/s_a_i.jpg": {
+    "source": "/local/templates/energoservice/img/s_a_i.jpg",
+    "title": "s_a_i.jpg",
+    "url": "/media/c67cd226b427116f1b49.jpg",
+    "display": "/media/c67cd226b427116f1b49.jpg.webp",
+    "bytes": 12653,
+    "sha256": "c67cd226b427116f1b49bfb7e1cbcd244cef4f2c1e058c13125a5096acd64200",
+    "width": 261,
+    "height": 207
+  },
+  "/local/templates/energoservice/img/sup_i.png": {
+    "source": "/local/templates/energoservice/img/sup_i.png",
+    "title": "sup_i.png",
+    "url": "/media/337e7cf196a1fab1a1d0.png",
+    "display": "/media/337e7cf196a1fab1a1d0.png.webp",
+    "bytes": 3611,
+    "sha256": "337e7cf196a1fab1a1d021b3366c7069d17fca39a8b43b3ea5c765e2b87d6c06",
+    "width": 128,
+    "height": 128
+  },
+  "/local/templates/energoservice/img/sup.jpg": {
+    "source": "/local/templates/energoservice/img/sup.jpg",
+    "title": "sup.jpg",
+    "url": "/media/ff4b43453d93b44baa6e.jpg",
+    "display": "/media/ff4b43453d93b44baa6e.jpg.webp",
+    "bytes": 60502,
+    "sha256": "ff4b43453d93b44baa6ee9bf184f8ddbbb374882cbe414a51eaa5a45ecc9fbc3",
+    "width": 840,
+    "height": 450
+  },
+  "/upload/iblock/ae5/mcvspo9ov4e0axq0bw2acm56n50mxh5g/main_news.jpg": {
+    "source": "/upload/iblock/ae5/mcvspo9ov4e0axq0bw2acm56n50mxh5g/main_news.jpg",
+    "title": "main_news.jpg",
+    "url": "/media/a25d7f54c9d0629eed8b.jpg",
+    "display": "/media/a25d7f54c9d0629eed8b.jpg.webp",
+    "bytes": 221884,
+    "sha256": "a25d7f54c9d0629eed8bb296ab0306f2984b575c88e0a45d93b4e6b898d83adb",
+    "width": 1360,
+    "height": 460
+  },
+  "/local/templates/energoservice/img/news_banner_bg.png": {
+    "source": "/local/templates/energoservice/img/news_banner_bg.png",
+    "title": "news_banner_bg.png",
+    "url": "/media/f2c74f2fd2daf5146c27.png",
+    "display": "/media/f2c74f2fd2daf5146c27.png.webp",
+    "bytes": 134863,
+    "sha256": "f2c74f2fd2daf5146c27fbe369984a0d682fa7c78abae890a4df1fb16e525e9a",
+    "width": 910,
+    "height": 460
+  },
+  "/local/templates/energoservice/img/phone.png": {
+    "source": "/local/templates/energoservice/img/phone.png",
+    "title": "phone.png",
+    "url": "/media/9d35f549f0542ed2d703.png",
+    "display": "/media/9d35f549f0542ed2d703.png.webp",
+    "bytes": 346,
+    "sha256": "9d35f549f0542ed2d7036db97e9ca0e3ecb760b887941bea05b8d0f594e72fd7",
+    "width": 14,
+    "height": 14
+  },
+  "/local/templates/energoservice/img/worktimes.png": {
+    "source": "/local/templates/energoservice/img/worktimes.png",
+    "title": "worktimes.png",
+    "url": "/media/bbaedce4ef0b16a9acc5.png",
+    "display": "/media/bbaedce4ef0b16a9acc5.png.webp",
+    "bytes": 354,
+    "sha256": "bbaedce4ef0b16a9acc5eb6969aefab7424b9bb79515767a1f76820e0f985f66",
+    "width": 14,
+    "height": 14
+  },
+  "/local/templates/energoservice/img/quest_icon.png": {
+    "source": "/local/templates/energoservice/img/quest_icon.png",
+    "title": "quest_icon.png",
+    "url": "/media/4178ef1d9e372de439bd.png",
+    "display": "/media/4178ef1d9e372de439bd.png.webp",
+    "bytes": 1161,
+    "sha256": "4178ef1d9e372de439bda94905c01ea4a8786182678b492772ea2d33bd7dab2e",
+    "width": 60,
+    "height": 60
+  },
+  "/upload/iblock/90e/0433bqpgkuncm42k1sze6fbvlzmjyzwq/news_1.jpg": {
+    "source": "/upload/iblock/90e/0433bqpgkuncm42k1sze6fbvlzmjyzwq/news_1.jpg",
+    "title": "news_1.jpg",
+    "url": "/media/ccdc4de240affe9bfc86.jpg",
+    "display": "/media/ccdc4de240affe9bfc86.jpg.webp",
+    "bytes": 19472,
+    "sha256": "ccdc4de240affe9bfc8634d198ff598e0874a84997157ec5a05949a312b5dd00",
+    "width": 324,
+    "height": 215
+  },
+  "/upload/iblock/8f1/x3v535485g907092tot0u1000mu98cb8/news_2.jpg": {
+    "source": "/upload/iblock/8f1/x3v535485g907092tot0u1000mu98cb8/news_2.jpg",
+    "title": "news_2.jpg",
+    "url": "/media/6c1a89424d60c58ec9c6.jpg",
+    "display": "/media/6c1a89424d60c58ec9c6.jpg.webp",
+    "bytes": 31136,
+    "sha256": "6c1a89424d60c58ec9c6fc8035d872b037bcf06c3bde7d8362f1bee1b7c8dbdd",
+    "width": 324,
+    "height": 215
+  },
+  "/upload/iblock/19b/yb1uj49eyfufmqqj9j7lizzljd0xw3r1/news_3.jpg": {
+    "source": "/upload/iblock/19b/yb1uj49eyfufmqqj9j7lizzljd0xw3r1/news_3.jpg",
+    "title": "news_3.jpg",
+    "url": "/media/7ed90b78692722ced16a.jpg",
+    "display": "/media/7ed90b78692722ced16a.jpg.webp",
+    "bytes": 33896,
+    "sha256": "7ed90b78692722ced16ab6d6703647d15ed694ad07d2a43bf1293b989f683a3a",
+    "width": 324,
+    "height": 216
+  },
+  "/upload/iblock/9df/s58vdg7jrt008f9aqo3qvoyncn2nfvyq/news_4.jpg": {
+    "source": "/upload/iblock/9df/s58vdg7jrt008f9aqo3qvoyncn2nfvyq/news_4.jpg",
+    "title": "news_4.jpg",
+    "url": "/media/773a86766fd9b4c602eb.jpg",
+    "display": "/media/773a86766fd9b4c602eb.jpg.webp",
+    "bytes": 26018,
+    "sha256": "773a86766fd9b4c602ebc2bbdbb4efb488575544c9c8f5172e492f779ede25f6",
+    "width": 324,
+    "height": 216
+  },
+  "/upload/iblock/173/c86umdn590d0223sy9xecsm02jfmwv7l/about_banner.jpg": {
+    "source": "/upload/iblock/173/c86umdn590d0223sy9xecsm02jfmwv7l/about_banner.jpg",
+    "title": "about_banner.jpg",
+    "url": "/media/5ba63ddc30c4dbbcaa33.jpg",
+    "display": "/media/5ba63ddc30c4dbbcaa33.jpg.webp",
+    "bytes": 272409,
+    "sha256": "5ba63ddc30c4dbbcaa3374c1e0c59aed9eca87f5a8251d4da401e4c8453d425e",
+    "width": 1362,
+    "height": 607
+  },
+  "/upload/iblock/83c/riwypp8algt6gqm1p1isbzyqo5kdl2mx/nap_banner.jpg": {
+    "source": "/upload/iblock/83c/riwypp8algt6gqm1p1isbzyqo5kdl2mx/nap_banner.jpg",
+    "title": "nap_banner.jpg",
+    "url": "/media/5778072860286f18c585.jpg",
+    "display": "/media/5778072860286f18c585.jpg.webp",
+    "bytes": 250438,
+    "sha256": "5778072860286f18c585ba167ea4e700a4e501b9fd585d3c32e29faf5e1a26dd",
+    "width": 1360,
+    "height": 574
+  }
+}

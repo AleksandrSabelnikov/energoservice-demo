@@ -1,0 +1,35 @@
+:root {
+  --paper: #fff;
+  --canvas: #f2f3ee;
+  --plate: #e8ebe4;
+  --ink: #252925;
+  --dark: #292d29;
+  --hover: #414741;
+  --muted: #566056;
+  --rule: #c6cbc3;
+  --field-line: #818a80;
+  --inverse-muted: #c7cfc5;
+  --dock: rgb(41 45 41 / 96%);
+  --brand: #1862a5;
+  --sans: 'Manrope Variable', Arial, sans-serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --display: 52px;
+  --display-leading: 1;
+  --heading: clamp(32px,3.8vw,56px);
+  --subheading: clamp(24px,2.2vw,32px);
+  --lead: clamp(19px,1.55vw,24px);
+  --body: clamp(16px,1.14vw,19px);
+  --ui: 14px;
+  --label: 12px;
+  --heading-weight: 350;
+  --heading-track: -.035em;
+  --gutter: clamp(20px,4.2vw,96px);
+  --space: clamp(56px,6.6vw,128px);
+  --spread-gap: clamp(24px,4vw,85px);
+  --control-radius: 14px;
+  --image-radius: clamp(18px,2.4vw,44px);
+  --control-height: 48px;
+  --ease: cubic-bezier(.22,1,.36,1);
+}
+@media(max-width:850px){:root{--display:40px;--display-leading:1.05}}
+@media(max-width:660px){:root{--display:28px;--display-leading:1.2;--gutter:16px;--heading:32px}}

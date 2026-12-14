@@ -1,0 +1,33 @@
+name: energoservice-astra
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: astra
+      POSTGRES_USER: astra
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set a private password}
+    ports: ["127.0.0.1:54931:5432"]
+    volumes: [astra-data:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U astra"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  web:
+    profiles: [web]
+    build: .
+    env_file: .env
+    volumes: [astra-photos:/app/.local/photos]
+    environment:
+      DATABASE_URL: postgresql://astra:${POSTGRES_PASSWORD}@db:5432/astra
+    ports: ["127.0.0.1:3137:3000"]
+    depends_on:
+      db: {condition: service_healthy}
+    healthcheck:
+      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 8s
+      retries: 3
+volumes:
+  astra-data:
+  astra-photos:
