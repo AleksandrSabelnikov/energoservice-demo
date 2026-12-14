@@ -10,3 +10,5 @@ playwright-report/
 .local/
 docs/migration/source/*.html
 *lighthouse.*/
+
+.DS_Store
